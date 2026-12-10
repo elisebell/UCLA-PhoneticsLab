@@ -71,7 +71,7 @@ export const members = [
     name: "Patricia Keating",
     occupation: "Faculty",
     imgSrc: Patricia_Keating,
-    link: " https://linguistics.ucla.edu/person/patricia-keating/",
+    link: "https://linguistics.ucla.edu/person/patricia-keating/",
   },
   {
     name: "Jody Kreiman",
